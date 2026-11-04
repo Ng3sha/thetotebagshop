@@ -9,7 +9,7 @@ export default function Hero() {
             <p className="text-[32px] text-[#001616] font-semibold font-Raleway">Shop your favourite totebag.</p>
             <p className="text=[18px] text-gray-700">Select the totebag that matches your fashion.</p>
           </div>
-          <div className="flex border border-gray-300 xl:w-329.5 lg:w-4xl md:w-3xl  h-113.75 bg-white rounded-[36px] py-10.5 px-10 relative overflow-hidden">
+          <div className="flex border border-gray-300 xl:w-315 lg:w-4xl md:w-3xl  h-113.75 bg-white rounded-[36px] py-10.5 px-10 relative overflow-hidden">
               <div className="flex flex-col gap-43.5">
                 <div className="flex gap-3">
                   <span className="w-7.25 h-4.25 bg-gray-700 rounded-full"></span>

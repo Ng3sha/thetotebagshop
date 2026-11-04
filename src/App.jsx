@@ -1,6 +1,7 @@
 
 import './App.css'
-import Shop from './pages/shop'
+import Cart from './pages/Cart'
+// import Preview from './pages/Preview'
 
 
 
@@ -9,7 +10,7 @@ function App() {
   return (
     <>
       <section>
-        <Shop />
+        <Cart />
         
       </section>
     </>
