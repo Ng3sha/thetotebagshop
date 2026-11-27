@@ -10,6 +10,7 @@ import avialablestock6 from "/src/assets/available-stock6.jpeg"
 import avialablestock7 from "/src/assets/available-stock7.jpeg"
 import avialablestock8 from "/src/assets/available-stock8.jpeg"
 import avialablestock11 from "/src/assets/available-stock11.jpeg"
+import Preview from "/src/pages/Preview"
 
 export default function AvailableStock() {
   return (
@@ -26,6 +27,7 @@ export default function AvailableStock() {
             imageUrl={avialablestock1}
             title={"Chinos"}
             price={"N5,000"}
+            Linkto={<Preview />}
             />
             {/* card 2 */}
             <Card 
