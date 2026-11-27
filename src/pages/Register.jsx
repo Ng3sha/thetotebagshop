@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router";
 
 import Button from "../components/Button";
 import Toast from "../components/Toast";
-import officewear from "../assets/officewear.jpg";
+import branded from "../assets/branded.jpeg";
 
 const URL = "https://lunavest-ecormerce.onrender.com";
 
@@ -87,10 +87,10 @@ export default function Register() {
 
       <div className="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
         {/* LEFT IMAGE */}
-        <div className="relative min-h-[280px] md:min-h-[760px] overflow-hidden">
+        <div className="relative min-h-70 md:min-h-190 overflow-hidden">
           <img
-            src={officewear}
-            alt="Fashion handbag collection"
+            src={branded}
+            alt="Fashion totebag collection"
             className="absolute inset-0 w-full h-full object-cover"
           />
 

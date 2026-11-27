@@ -1,4 +1,7 @@
 // import React from 'react'
+import image1 from "../assets/heroimg1.png"
+import image2 from "../assets/heroimg2.png"
+
 
 export default function Hero() {
   return (
@@ -26,8 +29,8 @@ export default function Hero() {
                 </div>
               </div>
               <div className="">
-                <img className="absolute -top-37 left-84 w-150 h-150" src="/src/assets/heroimg1.png" alt="" />
-                <img className="absolute right-0" src="/src/assets/heroimg2.png" alt="hero image 2" />
+                <img className="absolute -top-37 left-84 w-150 h-150" src={image1} alt="" />
+                <img className="absolute right-0" src={image2} alt="hero image 2" />
               </div>
           </div>
         </div>
